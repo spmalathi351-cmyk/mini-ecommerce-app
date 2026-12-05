@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="900" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F8FB"/>
+      <stop offset="100%" stop-color="#E9EEF5"/>
+    </linearGradient>
+    <linearGradient id="pedestal" x1="0" y1="360" x2="0" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DCE4EE"/>
+    </linearGradient>
+    <linearGradient id="navyBag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A3663"/>
+      <stop offset="100%" stop-color="#0B1B34"/>
+    </linearGradient>
+    <linearGradient id="orangeBag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF8C47"/>
+      <stop offset="100%" stop-color="#E5641C"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0F2342" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#heroBg)"/>
+  <circle cx="710" cy="130" r="170" fill="#FF7A2F" fill-opacity="0.08"/>
+  <circle cx="190" cy="460" r="210" fill="#0F2342" fill-opacity="0.05"/>
+
+  <!-- Studio Pedestal -->
+  <ellipse cx="450" cy="485" rx="330" ry="48" fill="#CBD5E1" fill-opacity="0.45"/>
+  <rect x="170" y="395" width="560" height="82" rx="41" fill="url(#pedestal)" filter="url(#softShadow)"/>
+
+  <!-- Minimalist Desk Lamp Left -->
+  <g filter="url(#softShadow)">
+    <ellipse cx="255" cy="400" rx="44" ry="12" fill="#1E293B"/>
+    <path d="M255 395 L230 250 L285 185" stroke="#0F2342" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M268 175 L330 205 L295 245 L252 205 Z" fill="#0F2342"/>
+    <ellipse cx="305" cy="224" rx="22" ry="12" transform="rotate(-35 305 224)" fill="#FDE68A"/>
+  </g>
+
+  <!-- Large Navy Shopping Bag -->
+  <g filter="url(#softShadow)">
+    <path d="M350 185 C350 138 425 138 425 185" stroke="#FF7A2F" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <rect x="315" y="185" width="145" height="220" rx="16" fill="url(#navyBag)"/>
+    <rect x="335" y="215" width="105" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.16"/>
+    <circle cx="387" cy="295" r="26" fill="#FFFFFF" fill-opacity="0.09"/>
+    <path d="M377 295 L385 303 L401 287" stroke="#FF7A2F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Accent Orange Shopping Bag -->
+  <g filter="url(#softShadow)">
+    <path d="M485 235 C485 198 545 198 545 235" stroke="#0F2342" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <rect x="455" y="235" width="120" height="175" rx="14" fill="url(#orangeBag)"/>
+    <rect x="475" y="262" width="80" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.28"/>
+  </g>
+
+  <!-- Headphones Foreground Right -->
+  <g filter="url(#softShadow)">
+    <path d="M585 350 C585 268 695 268 695 350" stroke="#0F2342" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <path d="M598 342 C598 282 682 282 682 342" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <rect x="565" y="335" width="32" height="62" rx="16" fill="#0F2342"/>
+    <rect x="572" y="344" width="10" height="44" rx="5" fill="#FF7A2F"/>
+    <rect x="683" y="335" width="32" height="62" rx="16" fill="#0F2342"/>
+    <rect x="698" y="344" width="10" height="44" rx="5" fill="#FF7A2F"/>
+  </g>
+
+  <!-- Smart Watch Box & Watch -->
+  <g filter="url(#softShadow)">
+    <rect x="210" y="345" width="90" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <rect x="239" y="328" width="32" height="96" rx="10" fill="#0F2342"/>
+    <rect x="234" y="349" width="42" height="52" rx="11" fill="#1E293B" stroke="#94A3B8" stroke-width="2.5"/>
+    <circle cx="255" cy="375" r="12" stroke="#FF7A2F" stroke-width="3" fill="none"/>
+    <path d="M255 368 V375 L260 379" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

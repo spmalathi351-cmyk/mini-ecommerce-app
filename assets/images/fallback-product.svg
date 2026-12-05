@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="20" fill="#F3F5F8"/>
+  <rect x="130" y="110" width="140" height="140" rx="24" fill="#E2E8F0"/>
+  <path d="M165 180L190 155L215 180L235 162L255 185V210C255 215.523 250.523 220 245 220H155C149.477 220 145 215.523 145 210V195L165 180Z" fill="#94A3B8"/>
+  <circle cx="172" cy="147" r="11" fill="#94A3B8"/>
+  <text x="200" y="290" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#475569">Image Unavailable</text>
+  <text x="200" y="314" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#64748B">ShopEase Product Preview</text>
+</svg>

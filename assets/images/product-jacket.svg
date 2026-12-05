@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F3F5F8"/>
+  <ellipse cx="200" cy="342" rx="108" ry="16" fill="#CBD5E1" fill-opacity="0.55"/>
+  <!-- Left & Right Sleeves -->
+  <path d="M118 102 L68 245 L104 256 L136 168 Z" fill="#1E3A6D"/>
+  <path d="M282 102 L332 245 L296 256 L264 168 Z" fill="#1E3A6D"/>
+  <!-- Jacket Body -->
+  <path d="M118 102 L162 84 H238 L282 102 L274 316 H126 Z" fill="#132B50"/>
+  <!-- Collar -->
+  <path d="M162 84 L200 124 L238 84 L222 72 H178 Z" fill="#0F2342"/>
+  <path d="M162 84 L182 118 L152 126 Z" fill="#274B87"/>
+  <path d="M238 84 L218 118 L248 126 Z" fill="#274B87"/>
+  <!-- Center Placket & Stitching -->
+  <line x1="200" y1="124" x2="200" y2="316" stroke="#0B1930" stroke-width="3"/>
+  <line x1="184" y1="126" x2="184" y2="316" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="216" y1="126" x2="216" y2="316" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <!-- Chest Pockets -->
+  <rect x="142" y="152" width="38" height="44" rx="4" fill="#1B3969" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M142 152 L161 168 L180 152 Z" fill="#274B87"/>
+  <rect x="220" y="152" width="38" height="44" rx="4" fill="#1B3969" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M220 152 L239 168 L258 152 Z" fill="#274B87"/>
+  <!-- Metallic Buttons -->
+  <circle cx="200" cy="148" r="4" fill="#E2E8F0"/>
+  <circle cx="200" cy="190" r="4" fill="#E2E8F0"/>
+  <circle cx="200" cy="232" r="4" fill="#E2E8F0"/>
+  <circle cx="200" cy="274" r="4" fill="#E2E8F0"/>
+</svg>
