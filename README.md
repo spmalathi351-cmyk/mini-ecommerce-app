@@ -142,4 +142,4 @@ The storefront is verified in a live headless/DevTools Chrome browser session ag
 
 ## Author
 
-Built for **InternCircle — Project 05 (Mini E-Commerce Web Application)** using HTML5, CSS3, Vanilla JavaScript, and `localStorage`.
+Built for **(Mini E-Commerce Web Application)** using HTML5, CSS3, Vanilla JavaScript, and `localStorage`.
